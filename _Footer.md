@@ -3,6 +3,6 @@
        alt="Logo VITA com Design Geométrico" 
        width="400" 
        height="400">
-
+   <br><sub><strong>VITA</strong> <strong>V</strong>ision-based <strong>I</strong>ntelligent <strong>T</strong>race <strong>A</strong>nalyzer</sub>
 
 ✍️ *Este repositório serve exclusivamente para fins acadêmicos e de organização.*
