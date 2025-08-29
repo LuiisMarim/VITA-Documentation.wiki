@@ -7,7 +7,7 @@ Este repositório tem como objetivo **organizar a documentação, referências e
 ---
 
 ## 📚 Estrutura
-- **/datasets** → Links e referências para bases de dados utilizadas.  
+- **[datasets](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Datasets/Datasetes.md)** → Links e referências para bases de dados utilizadas.  
 - **[papers](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers)** → Artigos científicos e estudos de referência.
 - **/docs** → Documentação geral e anotações.  
 
