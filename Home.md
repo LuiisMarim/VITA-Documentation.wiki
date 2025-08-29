@@ -1,0 +1,26 @@
+Bem vindo(a) a VITA-Documentation wiki!
+
+# 🧠 TCC - Auxílio ao Diagnóstico de Autismo com Visão Computacional e ML
+
+Este repositório tem como objetivo **organizar a documentação, referências e materiais de apoio** do Trabalho de Conclusão de Curso (TCC), que explora a hipótese:
+
+> O uso de técnicas de **visão computacional** e **aprendizado de máquina** pode contribuir como ferramenta de apoio ao diagnóstico do **Transtorno do Espectro Autista (TEA)**, por meio da análise de microexpressões faciais.
+
+---
+
+## 📚 Estrutura
+- **/datasets** → Links e referências para bases de dados utilizadas.  
+- **/papers** → Artigos científicos e estudos de referência.  
+- **/docs** → Documentação geral e anotações.  
+
+> Observação: O desenvolvimento de código não é o foco inicial deste repositório. O objetivo principal é **centralizar informações** para organização e consulta durante o andamento do TCC.
+
+---
+
+## 📌 Tema do artigo
+**VITA – Auxílio Neurocomportamental com Aprendizado de Máquina**  
+Breve descrição: proposta de sistema de apoio diagnóstico para TEA utilizando visão computacional e machine learning.  
+
+---
+
+✍️ *Este repositório serve exclusivamente para fins acadêmicos e de organização.*
