@@ -1,5 +1,3 @@
-**Papers / Uso de visão computacional para quantificar expressões faciais de crianças com autismo durante interações sociais naturalísticas**
-
 ### Resumo
 
 **Contexto**
