@@ -20,4 +20,4 @@
 
 - **🔗 Links Úteis**
   - [Repositório Principal](https://github.com/LuiisMarim/VITA-Documentation)
-  - [Relatar Problema](https://github.com/LuiisMarim/VITA-Documentation/issues)
+  - [Repositório De Papers](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers)
