@@ -11,3 +11,7 @@ O referencial proposto revelou diferença significativa (p < 0,001) na ativaçã
 
 **Conclusão**
 Nossa estrutura generalizada pode ser usada para quantificar traços psicofísicos em indivíduos com TEA e replicada em estudos semelhantes que requerem medições quantitativas de respostas comportamentais.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/A%20pilot%20study%20to%20identify%20autism%20related%20traits%20in%20spontaneous%20facial%20actions%20using%20computer%20vision)
