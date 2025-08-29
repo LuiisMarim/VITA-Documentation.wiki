@@ -18,7 +18,3 @@ Este repositório tem como objetivo **organizar a documentação, referências e
 ## 📌 Tema do artigo
 **VITA – Auxílio Neurocomportamental com Aprendizado de Máquina**  
 Breve descrição: proposta de sistema de apoio diagnóstico para TEA utilizando visão computacional e machine learning.  
-
----
-
-✍️ *Este repositório serve exclusivamente para fins acadêmicos e de organização.*
