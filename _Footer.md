@@ -1,0 +1,1 @@
+✍️ *Este repositório serve exclusivamente para fins acadêmicos e de organização.*
