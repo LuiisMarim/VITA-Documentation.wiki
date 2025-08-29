@@ -18,6 +18,11 @@
     - [Predictive approach for Autism Detection](Predictive-approach-for-Autism-Detection-using-Computer-Vision-and-Deep-Learning)
     - [Diagnosis system based on CNN](Research-and-development-of-autism-diagnosis-information-system-based-on-deep-convolution-neural-network-and-facial-expression-data)
 
+
+- **🎲 Datasets** 
+  -[Base de dados para treinamento](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Datasets/Datasetes.md)
+
+
 - **🔗 Links Úteis**
   - [Repositório Principal](https://github.com/LuiisMarim/VITA-Documentation)
   - [Repositório De Papers](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers)
