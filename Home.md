@@ -16,5 +16,6 @@ Este repositório tem como objetivo **organizar a documentação, referências e
 ---
 
 ## 📌 Tema do artigo
-**VITA: Instrumento analítico de micro expressões faciais para o diagnóstico de TEA**  
+**VITA: Instrumento analítico de micro expressões faciais para o diagnóstico de TEA**
+  
 Breve descrição: proposta de sistema de apoio diagnóstico para TEA utilizando visão computacional e machine learning.  
