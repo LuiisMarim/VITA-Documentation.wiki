@@ -1,5 +1,3 @@
-Bem vindo(a) a VITA-Documentation wiki!
-
 # 🧠 TCC - Auxílio ao Diagnóstico de Autismo com Visão Computacional e ML
 
 Este repositório tem como objetivo **organizar a documentação, referências e materiais de apoio** do Trabalho de Conclusão de Curso (TCC), que explora a hipótese:
