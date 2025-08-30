@@ -11,7 +11,7 @@
     - [Quantification of Autism Risk Behaviors](Computer-Vision-Analysis-for-Quantification-of-Autism-Risk-Behaviors)
     - [Systematic review (2009-2019)](Computer-vision-in-autism-spectrum-disorder-research:-a-systematic-review-of-published-studies-from-2009-to-2019)
     - [Interactive Autism Detection System](Computer-Vision%E2%80%90based-Interactive-Autism-Detection-System-using-Deep-Learning)
-    - [Deep learning systematic review](Deep-learning-for-the-identification-of-autism-traits-in-children-through-facial-expressions:-a-systematic-review)
+    - [Deep learning systematic review](Deep-learning-for-the-identification-of-autism-traits-in-children-through-facial-expressions-a-systematic-review)
     - [Diagnosis Using Deep Learning Techniques](Diagnosis-of-Autism-in-Children-Using-Deep-Learning-Techniques-by-Analyzing-Facial-Features)
     - [Early Detection with AI](Early-Detection-of-Neurodevelopmental-Disorders:-Quantifying-Autism-Behavioral-Markers-with-Computer-Vision-and-Artificial-Intelligence)
     - [Leveraging AI through facial expressions](Leveraging-artificial-intelligence-for-diagnosis-of-children-autism-through-facial-expressions)
