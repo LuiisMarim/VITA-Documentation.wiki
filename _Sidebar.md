@@ -13,7 +13,7 @@
     - [Interactive Autism Detection System](Computer-Vision%E2%80%90based-Interactive-Autism-Detection-System-using-Deep-Learning)
     - [Deep learning systematic review](Deep-learning-for-the-identification-of-autism-traits-in-children-through-facial-expressions-a-systematic-review)
     - [Diagnosis Using Deep Learning Techniques](Diagnosis-of-Autism-in-Children-Using-Deep-Learning-Techniques-by-Analyzing-Facial-Features)
-    - [Early Detection with AI](Early-Detection-of-Neurodevelopmental-Disorders:-Quantifying-Autism-Behavioral-Markers-with-Computer-Vision-and-Artificial-Intelligence)
+    - [Early Detection with AI](Early-Detection-of-Neurodevelopmental-Disorders-based-on-Quantifying-Autism-Behavioral-Markers-with-Computer-Vision-and-Artificial-Intelligence)
     - [Leveraging AI through facial expressions](Leveraging-artificial-intelligence-for-diagnosis-of-children-autism-through-facial-expressions)
     - [Predictive approach for Autism Detection](Predictive-approach-for-Autism-Detection-using-Computer-Vision-and-Deep-Learning)
     - [Diagnosis system based on CNN](Research-and-development-of-autism-diagnosis-information-system-based-on-deep-convolution-neural-network-and-facial-expression-data)
