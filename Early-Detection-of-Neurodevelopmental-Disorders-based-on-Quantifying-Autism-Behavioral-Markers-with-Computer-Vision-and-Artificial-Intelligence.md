@@ -11,3 +11,7 @@ O modelo mais avançado - utilizando uma Rede Neural Convolucional (CNN) com cam
 
 **Conclusão**
 A abordagem demonstra ser uma alternativa promissora aos métodos tradicionais de diagnóstico, oferecendo um processo mais rápido e acessível para a detecção precoce de TEA. O uso de tecnologia de webcam padrão torna o método particularmente adequado para implementação em ambientes com recursos limitados, potencialmente aumentando o acesso ao diagnóstico precoce.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Early_Detection_of_Neurodevelopmental_Disorders_Quantifying_Autism_Behavioral_Markers_with_Computer_Vision_and_Artific)
