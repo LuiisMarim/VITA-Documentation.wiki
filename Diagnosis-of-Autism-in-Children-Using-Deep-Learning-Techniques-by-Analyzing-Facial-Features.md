@@ -11,3 +11,7 @@ Os modelos obtiveram precisões de 84,66% (VGG16), 80,05% (VGG19) e 87,9% (Effic
 
 **Conclusão**
 Os resultados indicam que a análise de características faciais através de modelos de aprendizado profundo representa um método promissor para auxiliar no diagnóstico de TEA em crianças. A abordagem oferece potencial para um método de triagem não invasivo e acessível, embora mais pesquisas sejam necessárias para validar e refinar a técnica para aplicação clínica.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Diagnosis%20of%20Autism%20in%20Children%20Using%20Deep%20Learning%20Techniques%20by%20Analyzing%20Facial%20Features)
