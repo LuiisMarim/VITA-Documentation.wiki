@@ -11,3 +11,7 @@ Através das modificações realizadas, aumentamos a precisão do modelo de 77% 
 
 **Conclusão**
 A triagem precoce baseada na análise de características faciais pode facilitar o desenvolvimento de estratégias terapêuticas otimizadas no momento certo. Esta abordagem de aprendizado profundo oferece uma técnica automatizada promissora para o diagnóstico de TEA, com resultados significativamente melhores após as otimizações implementadas nos modelos. O sistema demonstra potencial para auxiliar profissionais de saúde em diagnósticos mais precisos e oportunos.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Computer_Vision-based_Interactive_Autism_Detection_System_using_Deep_Learning)
