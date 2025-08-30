@@ -11,3 +11,7 @@ São discutidas várias metodologias de IA, incluindo algoritmos de aprendizado 
 
 **Desafios e Conclusão**
 O artigo explora os desafios e limitações associados às abordagens baseadas em IA para detecção de TEA. No geral, a pesquisa demonstra que a IA tem contribuído significativamente para o diagnóstico e triagem do TEA, auxiliando tanto clínicos quanto pesquisadores na melhoria dos resultados para indivíduos no espectro autista.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Predictive_approach_for_Autism_Detection_using_Computer_Vision_and_Deep_Learning)
