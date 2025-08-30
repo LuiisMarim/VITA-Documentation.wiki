@@ -6,7 +6,7 @@
   - **Artigos Científicos**
     - [A pilot study to identify autism-related traits](A-pilot-study-to-identify-autism-related-traits-in-spontaneous-facial-actions-using-computer-vision)
     - [A Review on Computer Vision‑Based Techniques](A-Review-on-Computer-Vision%E2%80%90Based-Techniques-for-Autism-Symptoms-Detection-and-Recognition)
-    - [Video Games based Facial Expression Diagnosis](Autism-Spectrum-Disorder-Detection:-Video-Games-based-Facial-Expression-Diagnosis-using-Deep-Learning)
+    - [Video Games based Facial Expression Diagnosis](Autism-Spectrum-Disorder-Detection-through-Video-Games-based-Facial-Expression-Diagnosis-using-Deep-Learning)
     - [Explainable deep learning models](Automated-identification-of-autism-spectrum-disorder-from-facial-images-using-explainable-deep-learning-models)
     - [Quantification of Autism Risk Behaviors](Computer-Vision-Analysis-for-Quantification-of-Autism-Risk-Behaviors)
     - [Systematic review (2009-2019)](Computer-vision-in-autism-spectrum-disorder-research:-a-systematic-review-of-published-studies-from-2009-to-2019)
