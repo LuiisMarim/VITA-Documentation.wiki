@@ -14,3 +14,7 @@ Além de apresentar este paradigma, validamos o sistema para medir o engajamento
 
 **Conclusão**
 Os resultados sugerem que estes métodos objetivos e automáticos podem ser considerados para auxiliar a análise comportamental e são adequados para análises automáticas objetivas em estudos futuros, oferecendo uma alternativa escalável aos métodos tradicionais de avaliação.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Computer_Vision_Analysis_for_Quantification_of_Autism_Risk_Behaviors)
