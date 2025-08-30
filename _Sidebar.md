@@ -17,6 +17,8 @@
     - [Leveraging AI through facial expressions](Leveraging-artificial-intelligence-for-diagnosis-of-children-autism-through-facial-expressions)
     - [Predictive approach for Autism Detection](Predictive-approach-for-Autism-Detection-using-Computer-Vision-and-Deep-Learning)
     - [Diagnosis system based on CNN](Research-and-development-of-autism-diagnosis-information-system-based-on-deep-convolution-neural-network-and-facial-expression-data)
+    - [Computer Vision during social interactions](Using-computer-vision-to-quantify-facial-expressions-of-children-with-autism-during-naturalistic-social-interactions)
+
 
 - **🎲 Datasets** 
   - [Base de dados para treinamento](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Datasets/Datasetes.md)
