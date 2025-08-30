@@ -11,3 +11,7 @@ O estudo visa propor soluções para o diagnóstico de autismo através da integ
 
 **Conclusão**
 A revisão demonstra o potencial significativo da visão computacional e do aprendizado de máquina para auxiliar no processo de diagnóstico do TEA, oferecendo métodos inovadores e complementares aos protocolos tradicionais.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/A_Review_on_Computer_Vision-Based_Techniques_for_Autism_Symptoms_Detection_and_Recognition)
