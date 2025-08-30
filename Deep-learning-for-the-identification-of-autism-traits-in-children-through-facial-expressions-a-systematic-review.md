@@ -11,3 +11,7 @@ Os resultados destacam melhorias na precisão diagnóstica graças ao uso de apr
 
 **Conclusão**
 Este estudo ressalta a importância da colaboração internacional e da inovação tecnológica para avançar no diagnóstico e tratamento do autismo, oferecendo uma perspectiva abrangente sobre as tendências atuais e futuras neste campo interdisciplinar. A análise bibliométrica fornece um mapeamento valioso do desenvolvimento do campo e aponta direções para pesquisas futuras.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Deep%20learning%20for%20the%20identification%20of%20autism%20traits%20in%20children)
