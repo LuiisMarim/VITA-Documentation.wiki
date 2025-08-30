@@ -23,7 +23,7 @@ Abaixo está uma lista organizada de artigos científicos que compõem o acervo 
 5. [**Computer Vision Analysis for Quantification of Autism Risk Behaviors**](Computer-Vision-Analysis-for-Quantification-of-Autism-Risk-Behaviors)
    - Artigo sobre análise por visão computacional para quantificação de comportamentos de risco para autismo.
 
-6. [**Computer vision in autism spectrum disorder research: a systematic review of published studies from 2009 to 2019**](Computer-vision-in-autism-spectrum-disorder-research:-a-systematic-review-of-published-studies-from-2009-to-2019)
+6. [**Computer vision in autism spectrum disorder research: a systematic review of published studies from 2009 to 2019**](Deep-learning-for-the-identification-of-autism-traits-in-children-through-facial-expressions-a-systematic-review)
    - Revisão sistemática de estudos publicados entre 2009 e 2019 sobre o uso de visão computacional na pesquisa de TEA.
 
 7. [**Computer Vision‑based Interactive Autism Detection System using Deep Learning**](Computer-Vision%E2%80%90based-Interactive-Autism-Detection-System-using-Deep-Learning)
