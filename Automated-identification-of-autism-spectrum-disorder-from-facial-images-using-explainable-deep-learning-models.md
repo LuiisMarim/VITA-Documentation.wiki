@@ -11,3 +11,7 @@ Os resultados experimentais demonstram a eficácia do framework proposto, com o 
 
 **Conclusão**
 Este trabalho representa um avanço significativo no diagnóstico automatizado de TEA, oferecendo uma solução confiável, eficiente e interpretável que pode auxiliar clínicos na realização de diagnósticos precisos e oportunos. A integração de técnicas de XAI proporciona transparência ao modelo, facilitando sua adoção em contextos clínicos.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Automated%20identification%20of%20autism%20spectrum%20disorder%20from%20facial%20images%20using%20explainable%20deep%20learning%20models)
