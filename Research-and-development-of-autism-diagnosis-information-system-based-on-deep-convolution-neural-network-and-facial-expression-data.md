@@ -17,3 +17,7 @@ A base de dados CK+ contém algumas imagens de expressão facial de adultos. Par
 
 **Originalidade e Valor**
 Esta pesquisa utiliza dados de expressão facial e as mais recentes tecnologias de inteligência artificial, sendo tecnologicamente avançada. A precisão diagnóstica do autismo é superior à dos sistemas tradicionais, tornando este estudo inovador. Os temas de pesquisa vêm das necessidades reais dos médicos, e os conteúdos e métodos de pesquisa foram discutidos com médicos várias vezes. O sistema pode diagnosticar o autismo o mais cedo possível, promover o tratamento precoce e a reabilitação dos pacientes e, consequentemente, reduzir o fardo econômico e mental dos pacientes. Portanto, este sistema de informação possui bons benefícios sociais e valor de aplicação.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Research%20and%20development%20of%20autism%20diagnosis%20information%20system%20based%20on%20deep%20convolution%20neural%20network%20and%20facial%20expression%20data)
