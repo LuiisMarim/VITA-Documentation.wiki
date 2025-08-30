@@ -11,3 +11,7 @@ O ResNet152 alcançou a maior taxa de precisão de 89% atuando independentemente
 
 **Conclusão**
 Os resultados da pesquisa demonstram que as ferramentas de IA mostram promise para fornecer métodos altamente precisos e padronizados para detectar o TEA em estágio inicial. Pesquisas futuras precisam incluir múltiplos tipos de dados, estender a variabilidade do conjunto de dados e otimizar sistemas de arquitetura híbrida para elevar a previsão diagnóstica. A incorporação da inteligência artificial nos serviços de avaliação de TEA tem o potencial de transformar as abordagens terapêuticas precoces, levando a melhores resultados para crianças autistas em todo o mundo.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Leveraging%20artificial%20intelligence%20for%20diagnosis%20of%20children%20autism%20through%20facial%20expressions)
