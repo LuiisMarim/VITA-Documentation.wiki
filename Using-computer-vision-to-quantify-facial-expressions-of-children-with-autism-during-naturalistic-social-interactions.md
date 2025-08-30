@@ -14,3 +14,7 @@ Nosso estudo limitou-se a crianças verbais com autismo que completaram avaliaç
 
 **Conclusões**
 Algoritmos automatizados de análise facial comumente usados exibem grande variabilidade em sua saída ao identificar expressões faciais de crianças pequenas durante interações sociais naturalísticas. No entanto, todos os três algoritmos não identificaram diferenças na quantidade de expressões faciais entre os grupos, sugerindo que a produção atípica de expressões faciais em crianças verbais com autismo provavelmente está relacionada à sua qualidade, timing e contexto social, em vez de sua quantidade durante a interação social natural.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Using%20computer%20vision%20to%20quantify%20facial%20expressions%20of%20children%20with%20autism%20during%20naturalistic%20social%20interactions)
