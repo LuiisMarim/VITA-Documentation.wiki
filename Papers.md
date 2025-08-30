@@ -46,3 +46,6 @@ Abaixo está uma lista organizada de artigos científicos que compõem o acervo 
 
 13. [**Research and development of autism diagnosis information system based on deep convolution neural network and facial expression data**](Research-and-development-of-autism-diagnosis-information-system-based-on-deep-convolution-neural-network-and-facial-expression-data)
     - Descreve a pesquisa e desenvolvimento de um sistema de informação para diagnóstico de autismo baseado em redes neurais convolucionais.
+
+14. [**Using computer vision to quantify facial expressions of children with autism during naturalistic social interactions**](https://github.com/LuiisMarim/VITA-Documentation/wiki/Using-computer-vision-to-quantify-facial-expressions-of-children-with-autism-during-naturalistic-social-interactions)
+    - Dificuldades com comunicação não-verbal, incluindo o uso atípico de expressões faciais, são uma característica central do autismo.
