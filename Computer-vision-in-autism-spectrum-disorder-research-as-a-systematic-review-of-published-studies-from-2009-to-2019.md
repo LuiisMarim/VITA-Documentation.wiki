@@ -14,3 +14,7 @@ Um total de 94 estudos foram incluídos na análise. Os artigos elegíveis foram
 
 **Conclusão**
 Os achados desta revisão sugerem que a análise de visão computacional é útil para a quantificação de marcadores comportamentais/biológicos, o que pode levar a uma análise mais objetiva na pesquisa do autismo. Finalmente, direções futuras de pesquisa são delineadas, indicando o potencial promissor desta área para avanços no diagnóstico e entendimento do TEA.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Computer%20vision%20in%20autism%20spectrum%20disorder%20research%20a%20systematic%20review%20of%20published%20studies%20from%202009%20to%202019)
