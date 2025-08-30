@@ -14,7 +14,7 @@ Abaixo está uma lista organizada de artigos científicos que compõem o acervo 
 2. [**A Review on Computer Vision‑Based Techniques for Autism Symptoms Detection and Recognition**](A-Review-on-Computer-Vision%E2%80%90Based-Techniques-for-Autism-Symptoms-Detection-and-Recognition)
    - Revisão abrangente das técnicas baseadas em visão computacional para detecção e reconhecimento de sintomas de autismo.
 
-3. [**Autism Spectrum Disorder Detection: Video Games based Facial Expression Diagnosis using Deep Learning**](Autism-Spectrum-Disorder-Detection:-Video-Games-based-Facial-Expression-Diagnosis-using-Deep-Learning)
+3. [**Autism Spectrum Disorder Detection: Video Games based Facial Expression Diagnosis using Deep Learning**](Autism-Spectrum-Disorder-Detection-through-Video-Games-based-Facial-Expression-Diagnosis-using-Deep-Learning)
    - Aborda o diagnóstico de expressões faciais utilizando jogos de vídeo e técnicas de deep learning.
 
 4. [**Automated identification of autism spectrum disorder from facial images using explainable deep learning models**](Automated-identification-of-autism-spectrum-disorder-from-facial-images-using-explainable-deep-learning-models)
