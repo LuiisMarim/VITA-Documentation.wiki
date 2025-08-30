@@ -35,7 +35,7 @@ Abaixo está uma lista organizada de artigos científicos que compõem o acervo 
 9. [**Diagnosis of Autism in Children Using Deep Learning Techniques by Analyzing Facial Features**](Diagnosis-of-Autism-in-Children-Using-Deep-Learning-Techniques-by-Analyzing-Facial-Features)
    - Discute técnicas de diagnóstico de autismo em crianças através da análise de características faciais usando deep learning.
 
-10. [**Early Detection of Neurodevelopmental Disorders: Quantifying Autism Behavioral Markers with Computer Vision and Artificial Intelligence**](Early-Detection-of-Neurodevelopmental-Disorders:-Quantifying-Autism-Behavioral-Markers-with-Computer-Vision-and-Artificial-Intelligence)
+10. [**Early Detection of Neurodevelopmental Disorders: Quantifying Autism Behavioral Markers with Computer Vision and Artificial Intelligence**](Early-Detection-of-Neurodevelopmental-Disorders-based-on-Quantifying-Autism-Behavioral-Markers-with-Computer-Vision-and-Artificial-Intelligence)
     - Aborda a detecção precoce de distúrbios do neurodesenvolvimento quantificando marcadores comportamentais do autismo.
 
 11. [**Leveraging artificial intelligence for diagnosis of children autism through facial expressions**](Leveraging-artificial-intelligence-for-diagnosis-of-children-autism-through-facial-expressions)
