@@ -11,3 +11,7 @@ O modelo de Rede Neural Convolucional (CNN) e deep learning apresentou resultado
 
 **Conclusão**
 A interface impulsionada pelo algoritmo apresentado demonstra ser uma ferramenta promissora para extrair informações quantitativas a partir de expressões faciais durante jogos, auxiliando potencialmente no processo de diagnóstico do TEA. A alta precisão do modelo sugere que a metodologia pode ser replicada e expandida em estudos futuros.
+
+## Leia ⬇️
+
+[Artigo](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers/Autism-Spectrum-Disorder-Detection-Video-Games-based-Facial-Expression-Diagnosis-using-Deep-Learning)
