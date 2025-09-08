@@ -9,7 +9,7 @@ Este repositório tem como objetivo **organizar a documentação, referências e
 ## 📚 Estrutura
 - **[datasets](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Datasets/Datasetes.md)** → Links e referências para bases de dados utilizadas.  
 - **[papers](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers)** → Artigos científicos e estudos de referência.
-- **/docs** → Documentação geral e anotações.  
+- **[docs](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Docs/docs.md)** → Documentação geral e anotações.  
 
 > Observação: O desenvolvimento de código não é o foco inicial deste repositório. O objetivo principal é **centralizar informações** para organização e consulta durante o andamento do TCC.
 
