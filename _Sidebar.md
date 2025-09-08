@@ -23,6 +23,9 @@
 - **🎲 Datasets** 
   - [Base de dados para treinamento](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Datasets/Datasetes.md)
 
+- **📃 Anotações** 
+  - [Docs](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Docs/docs.md)
+
 
 - **🔗 Links Úteis**
   - [Repositório Principal](https://github.com/LuiisMarim/VITA-Documentation)
