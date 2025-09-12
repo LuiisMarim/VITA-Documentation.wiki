@@ -27,7 +27,7 @@
   - [Docs](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Docs/docs.md)
 
 - **👁️‍🗨️ Códigos para testes** 
-  - [Docs](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Test%20Codes/readme.md)
+  - [Codes](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Test%20Codes/readme.md)
 
 
 
