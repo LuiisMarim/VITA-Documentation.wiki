@@ -11,6 +11,7 @@ Este repositório tem como objetivo **organizar a documentação, referências e
 - **[papers](https://github.com/LuiisMarim/VITA-Documentation/tree/main/VITA/Papers)** → Artigos científicos e estudos de referência.
 - **[docs](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Docs/docs.md)** → Documentação geral e anotações.  
 - **[codes](https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Test%20Codes/readme.md)** → Códigos de teste e suas explicações.  
+- **[Entrevistas(https://github.com/LuiisMarim/VITA-Documentation/blob/main/VITA/Interviews/L%C3%B3gica%20de%20questionamento.md)** → Bruto de perguntas
 
 > Observação: O desenvolvimento de código não é o foco inicial deste repositório. O objetivo principal é **centralizar informações** para organização e consulta durante o andamento do TCC.
 
